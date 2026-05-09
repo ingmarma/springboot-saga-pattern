@@ -1,0 +1,8 @@
+com\ingmarma\saga\PaymentService.class
+com\ingmarma\saga\OrderService.class
+com\ingmarma\saga\StockService.class
+com\ingmarma\saga\CheckoutController.class
+com\ingmarma\saga\SagaPatternApplication.class
+com\ingmarma\saga\SagaResult.class
+com\ingmarma\saga\CheckoutOrchestrator.class
+com\ingmarma\saga\SagaStep.class
